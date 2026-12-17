@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>전월세 전환율 5.25% 기준과 월세 적정선 계산법 (2026년 12월) | 집점검</title>
+  <meta name="description" content="2026년 12월 기준 전월세 전환율 법정 상한은 연 5.25%입니다. 기준금리 3.25%에 2%p를 더하는 구조, 상한 월세 계산 공식, 전환 규모별 상한 금액표, 5% 증액 상한과 겹칠 때의 판단법, 월세를 전세로 돌릴 때 주의점까지 정리했습니다.">
+  <meta name="keywords" content="전월세 전환율, 전월세 전환율 5.25, 법정 전환율, 월세 전환 계산, 전세 월세 전환, 상한 월세, 기준금리 3.25, 전월세 전환율 계산기">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0f766e">
+  <link rel="canonical" href="https://hongikre-beep.github.io/guide-conversion-rate.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="집점검">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:title" content="전월세 전환율 5.25% 기준과 월세 적정선 계산법 (2026년 12월)">
+  <meta property="og:description" content="기준금리 3.25% + 2%p = 법정 상한 연 5.25%. 제안받은 월세가 상한을 넘는지 계산하는 방법과, 5% 증액 상한이 함께 걸릴 때의 판단법을 정리했습니다.">
+  <meta property="og:url" content="https://hongikre-beep.github.io/guide-conversion-rate.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "전월세 전환율 5.25% 기준과 월세 적정선 계산법",
+        "description": "2026년 12월 기준 전월세 전환율 법정 상한 연 5.25%의 근거와 상한 월세 계산법, 5% 증액 상한과의 관계, 월세를 전세로 돌릴 때의 주의점을 정리한 가이드.",
+        "inLanguage": "ko-KR",
+        "datePublished": "2026-12-18",
+        "dateModified": "2026-12-18",
+        "author": { "@type": "Organization", "name": "집점검 편집팀" },
+        "publisher": { "@type": "Organization", "name": "집점검", "url": "https://hongikre-beep.github.io/" },
+        "mainEntityOfPage": { "@type": "WebPage", "@id": "https://hongikre-beep.github.io/guide-conversion-rate.html" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "집점검", "item": "https://hongikre-beep.github.io/" },
+          { "@type": "ListItem", "position": 2, "name": "전월세 전환율 가이드", "item": "https://hongikre-beep.github.io/guide-conversion-rate.html" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "2026년 12월 전월세 전환율 법정 상한은 얼마인가요?",
+            "acceptedAnswer": { "@type": "Answer", "text": "연 5.25%입니다. 주택임대차보호법 제7조의2와 시행령 제9조에 따라 연 10%와 '한국은행 기준금리 + 연 2%p' 중 낮은 비율을 적용합니다. 2026년 11월 26일 기준금리가 연 3.25%로 인상되어 3.25% + 2%p = 5.25%가 상한입니다." }
+          },
+          {
+            "@type": "Question",
+            "name": "신규 계약의 월세도 법정 전환율을 넘으면 안 되나요?",
+            "acceptedAnswer": { "@type": "Answer", "text": "아닙니다. 제7조의2는 이미 체결된 계약에서 보증금의 전부 또는 일부를 월 단위 차임으로 전환하는 경우를 규제합니다. 처음 맺는 신규 계약이나, 갱신요구권과 무관하게 새 조건으로 합의해 다시 쓰는 계약의 월세 수준에는 이 상한이 직접 적용되지 않습니다." }
+          },
+          {
+            "@type": "Question",
+            "name": "상한을 넘는 월세를 이미 냈다면 돌려받을 수 있나요?",
+            "acceptedAnswer": { "@type": "Answer", "text": "제10조의2에 따라 초과 지급한 차임 상당액의 반환을 청구할 수 있습니다. 제10조는 이 법에 위반된 약정 중 임차인에게 불리한 부분의 효력을 인정하지 않습니다. 다만 실제 청구는 계약 내용과 지급 내역을 근거로 해야 하므로 분쟁조정이나 법률 상담을 함께 검토하세요." }
+          },
+          {
+            "@type": "Question",
+            "name": "월세를 보증금으로 바꿀 때도 전환율 상한이 있나요?",
+            "acceptedAnswer": { "@type": "Answer", "text": "없습니다. 제7조의2는 보증금을 월차임으로 전환하는 방향만 규제합니다. 반대 방향인 월세의 보증금 전환은 당사자 합의로 정하며, 이때는 시장 전환율 통계를 참고합니다. 다만 갱신 과정에서 조건을 바꾸려면 임차인의 동의가 필요합니다." }
+          },
+          {
+            "@type": "Question",
+            "name": "기준금리가 오르면 이미 정한 월세도 자동으로 오르나요?",
+            "acceptedAnswer": { "@type": "Answer", "text": "아닙니다. 전환율 상한은 전환을 합의하는 시점의 계산에 쓰는 기준입니다. 이미 계약서에 적은 월세를 금리 인상만으로 올리려면 제7조의 증액청구 요건을 따라야 하며, 계약 또는 직전 증액 후 1년이 지나야 하고 20분의 1(5%)을 넘을 수 없습니다." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5912736803052089" crossorigin="anonymous"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="집점검 홈">
+        <svg class="brand-mark" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true">
+          <rect width="32" height="32" rx="9" fill="#0f766e"/>
+          <path d="M8 16.2 16 9l8 7.2v7.3a1 1 0 0 1-1 1h-4.4v-5.2h-5.2v5.2H9a1 1 0 0 1-1-1v-7.3Z" fill="#fff"/>
+          <path d="m19.4 13.3 1.5 1.5 2.6-2.8" fill="none" stroke="#0f766e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="brand-name">집점검</span>
+      </a>
+      <nav class="main-nav" aria-label="주요 메뉴">
+        <a href="index.html#calc">계산기</a>
+        <a href="index.html#guides" aria-current="page">계약 가이드</a>
+        <a href="index.html#faq">FAQ</a>
+        <a href="about.html">소개</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-header">
+      <div class="container narrow">
+        <nav class="breadcrumb" aria-label="현재 위치">
+          <a href="index.html">집점검</a><span>›</span><a href="index.html#guides">계약 가이드</a><span>›</span>전월세 전환율
+        </nav>
+        <p class="eyebrow">계약 가이드 ① 전환율</p>
+        <h1>전월세 전환율 5.25% 기준과<br>월세 적정선 계산법</h1>
+        <p>“이 월세, 법정 상한을 넘는 걸까?” 2026년 12월 기준 상한은 <strong>연 5.25%</strong>입니다. 상한이 어디서 나온 숫자인지, 내 계약의 상한 월세가 얼마인지, 5% 증액 상한과 겹칠 때 무엇을 먼저 봐야 하는지 순서대로 정리했습니다.</p>
+        <p class="article-meta"><span>기준일 2026년 12월 18일</span><span>근거 주택임대차보호법 제7조의2·시행령 제9조</span><span>약 9분</span></p>
+      </div>
+    </section>
+
+    <section class="page-body">
+      <div class="container narrow">
+        <div class="toc" aria-label="문서 내 목차">
+          <a href="#why">5.25%가 나온 이유</a>
+          <a href="#formula">계산 공식</a>
+          <a href="#table">규모별 상한 월세</a>
+          <a href="#five">5% 증액 상한과 겹칠 때</a>
+          <a href="#steps">적정선 판단 4단계</a>
+          <a href="#mistakes">자주 하는 실수</a>
+          <a href="#reverse">월세→전세 전환</a>
+          <a href="#faq">FAQ</a>
+        </div>
+
+        <div class="card" id="why">
+          <h2>1. 5.25%가 나온 이유 — 숫자 두 개만 보면 됩니다</h2>
+          <p>전월세 전환율은 전세 보증금의 전부 또는 일부를 월세로 바꿀 때 적용하는 연간 비율입니다. 「주택임대차보호법」 제7조의2는 보증금을 월 단위 차임으로 전환하는 경우, 전환되는 금액에 다음 두 비율 중 <strong>낮은 비율</strong>을 곱한 월차임을 넘을 수 없다고 정합니다.</p>
+          <ul>
+            <li><strong>연 10%</strong> — 시행령 제9조 제1항이 정한 비율(은행 대출금리와 지역 경제 여건을 고려한 비율)</li>
+            <li><strong>한국은행 기준금리 + 연 2%p</strong> — 시행령 제9조 제2항이 정한 가산 이율</li>
+          </ul>
+          <p>기준금리가 3.25%인 지금 두 번째 값은 5.25%이고, 10%보다 낮으므로 <strong>법정 상한은 연 5.25%</strong>입니다. 기준금리가 8%를 넘지 않는 한 실제 상한은 언제나 “기준금리 + 2%” 쪽이 됩니다.</p>
+          <div class="callout">
+            <p><strong>2026년 12월 18일 기준</strong> — 한국은행 기준금리 연 3.25%(2026. 11. 26. 인상) → 법정 전환율 상한 <strong>연 5.25%</strong>. 기준금리는 금융통화위원회가 결정하면 즉시 공시되고, 상한도 그 금리에 맞춰 움직입니다.</p>
+          </div>
+          <h3>기준금리 변화에 따른 상한의 이동</h3>
+          <div class="table-wrap" role="region" aria-label="기준금리와 전환율 상한 변동" tabindex="0">
+            <table>
+              <caption>최근 기준금리 결정과 전월세 전환율 법정 상한</caption>
+              <thead>
+                <tr><th scope="col">적용 시작</th><th scope="col">한국은행 기준금리</th><th scope="col">가산 이율</th><th scope="col">법정 상한</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>2026. 11. 26.</td><td>3.25%</td><td>+ 2.0%p</td><td><strong>5.25%</strong></td></tr>
+                <tr><td>2026. 8. 27.</td><td>3.00%</td><td>+ 2.0%p</td><td>5.00%</td></tr>
+                <tr><td>2026. 7. 16.</td><td>2.75%</td><td>+ 2.0%p</td><td>4.75%</td></tr>
+                <tr><td>2025. 5. 29.</td><td>2.50%</td><td>+ 2.0%p</td><td>4.50%</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="small">가산 이율은 원래 연 3.5%였습니다. 2020년 9월 29일 시행령 개정으로 연 2%로 낮아졌습니다. 그래서 오래된 안내문이나 계산기에는 “기준금리 + 3.5%”라는 옛 산식이 남아 있는 경우가 있습니다. 숫자를 넣기 전에 <strong>한국은행이 지금 공시한 기준금리</strong>와 <strong>가산 이율 2%</strong>를 먼저 확인하세요.</p>
+        </div>
+
+        <div class="card" id="formula">
+          <h2>2. 계산 공식 — 세 줄이면 끝납니다</h2>
+          <p>전환율은 “전환되는 보증금”에만 붙습니다. 기존 보증금 전체가 아니라, <strong>기존 보증금에서 전환 후 보증금을 뺀 금액</strong>이 기준입니다. 이 한 가지를 놓치면 결과가 크게 달라집니다.</p>
+          <div class="formula-box">
+            <p class="formula-title">전세 → 월세 (법정 상한이 적용되는 방향)</p>
+            <p class="formula">전환 대상 보증금 = 기존 보증금 − 전환 후 보증금</p>
+            <p class="formula">법정 상한 월세 = 전환 대상 보증금 × 5.25% ÷ 12</p>
+            <p class="formula">제안받은 월세의 전환율(%) = 월세 × 12 ÷ 전환 대상 보증금 × 100</p>
+          </div>
+          <div class="formula-box">
+            <p class="formula-title">월세 → 전세 (법정 상한이 없는 방향, 참고 계산)</p>
+            <p class="formula">보증금 인상액 = 줄어드는 월세 × 12 ÷ 적용하기로 한 전환율</p>
+            <p class="formula">예: 월세 50만원을 없애고 연 5.25%를 적용하면 50만 × 12 ÷ 5.25% = 약 1억 1,429만원</p>
+          </div>
+          <p>예를 들어 전세 2억원 계약에서 보증금을 2,000만원으로 낮추고 나머지 1억 8,000만원을 월세로 돌린다면, 상한 월세는 1억 8,000만 × 5.25% ÷ 12 = <strong>월 78만 7,500원</strong>입니다. 임대인이 월 90만원을 제안했다면 전환율은 90만 × 12 ÷ 1억 8,000만 = <strong>6.0%</strong>로, 상한을 넘습니다. 이때 초과분은 월 11만 2,500원, 연 135만원입니다.</p>
+          <p class="small">※ 반전세에서 보증금과 월세가 함께 바뀌는 경우에는 “전환 대상 보증금”을 정하는 방식(보증금 증액분만 보는지, 총액을 보는지)에 따라 결과가 달라질 수 있습니다. 협의할 때 어떤 금액을 전환 대상으로 삼았는지 계약서나 변경합의서에 적어 두면 나중의 다툼을 줄일 수 있습니다.</p>
+        </div>
+
+        <div class="card" id="table">
+          <h2>3. 전환 규모별 상한 월세 (연 5.25% 기준)</h2>
+          <p>계산기를 켜지 않아도 감을 잡을 수 있도록, 전환 대상 보증금별 상한 월세를 정리했습니다. 제안받은 월세가 이 표의 금액보다 크면 상한 초과입니다.</p>
+          <div class="table-wrap" role="region" aria-label="전환 대상 보증금별 상한 월세" tabindex="0">
+            <table>
+              <caption>전환 대상 보증금별 법정 상한 월세·연 상한 (연 5.25%)</caption>
+              <thead>
+                <tr><th scope="col">전환 대상 보증금</th><th scope="col">상한 월세</th><th scope="col">연 환산 상한</th><th scope="col">참고 (연 5.00%일 때)</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>1,000만원</td><td>43,750원</td><td>52만 5,000원</td><td>41,666원</td></tr>
+                <tr><td>3,000만원</td><td>131,250원</td><td>157만 5,000원</td><td>125,000원</td></tr>
+                <tr><td>5,000만원</td><td>218,750원</td><td>262만 5,000원</td><td>208,333원</td></tr>
+                <tr><td>1억원</td><td>437,500원</td><td>525만원</td><td>416,666원</td></tr>
+                <tr><td>1억 8,000만원</td><td>787,500원</td><td>945만원</td><td>750,000원</td></tr>
+                <tr><td>2억원</td><td>875,000원</td><td>1,050만원</td><td>833,333원</td></tr>
+                <tr><td>3억원</td><td>1,312,500원</td><td>1,575만원</td><td>1,250,000원</td></tr>
+                <tr><td>5억원</td><td>2,187,500원</td><td>2,625만원</td><td>2,083,333원</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="small">※ 2026년 8월 27일부터 11월 25일까지는 기준금리 3.00%로 상한이 5.00%였습니다. 그 사이에 전환을 합의해 계약서를 썼다면 그때의 상한이 적용되고, 이후 새로 전환하는 건에는 5.25%가 적용됩니다.</p>
+          <p><a href="index.html#calc" data-goto-tab="conv">전월세 전환율 계산기에서 내 금액으로 바로 확인하기 →</a></p>
+        </div>
+
+        <div class="card" id="five">
+          <h2>4. 5% 증액 상한과 겹칠 때 — 두 상한을 함께 봐야 합니다</h2>
+          <p>갱신 국면에서는 상한이 하나 더 붙습니다. 「주택임대차보호법」 제7조의 <strong>차임·보증금 증액 상한 5%</strong>(20분의 1)입니다. 계약갱신요구권으로 갱신되는 계약은 전 임대차와 같은 조건으로 다시 계약된 것으로 보되, 차임과 보증금은 제7조의 범위에서만 증감할 수 있습니다(제6조의3 제3항).</p>
+          <p>여기서 자주 갈리는 지점이 “갱신하면서 전세를 월세로 바꾸는 것”입니다. 국토교통부 해석은 갱신되는 임대차를 같은 조건으로 보므로, <strong>임차인의 동의 없이 전세를 월세로 바꾸는 것은 곤란</strong>하다고 봅니다. 동의해서 전환하기로 했다면, 그 전환에도 제7조의2의 법정 전환율이 그대로 적용됩니다. 즉 <strong>상한 5.25%와 증액 상한 5%가 동시에</strong> 걸립니다.</p>
+          <div class="callout callout-warn">
+            <p><strong>보증금과 월세를 함께 올릴 때의 인상률</strong>은 손으로 계산하면 틀리기 쉽습니다. 실무에서는 보증금을 전환율로 월세로 환산해 <strong>환산보증금(보증금 + 월세 × 12 ÷ 전환율)</strong>으로 바꾼 뒤, 변경 전후를 비교하는 방식을 씁니다. 전환율 칸에는 그날 공시된 기준금리를 반영한 5.25%를 넣어야 합니다.</p>
+          </div>
+          <h3>계산 예: 보증금 1억원 · 월세 50만원 반전세에서 차임만 5% 올린다면</h3>
+          <ul>
+            <li>보증금 1억원의 5%(500만원)를 5.25%로 월세 환산 → 500만 × 5.25% ÷ 12 = <strong>월 21,875원</strong></li>
+            <li>월세 50만원의 5% → <strong>월 25,000원</strong></li>
+            <li>합계 증액분 <strong>월 46,875원</strong> → 최대 월세 <strong>546,875원</strong></li>
+          </ul>
+          <p>만약 임대인이 “시세가 올랐다”며 이보다 큰 폭을 요구하면, 그것은 법정 증액 상한을 넘는 요구입니다. 제10조는 이 법에 위반된 약정 중 임차인에게 불리한 부분의 효력을 인정하지 않고, 제10조의2는 초과 지급분의 반환을 청구할 수 있게 합니다. 합의로 5%를 넘겨 정했더라도 마찬가지로 효력이 없다는 것이 통설·판례의 흐름입니다.</p>
+        </div>
+
+        <div class="card" id="steps">
+          <h2>5. 적정선 판단 4단계</h2>
+          <ol class="steps">
+            <li><strong>전환 대상 보증금을 확정합니다</strong>기존 보증금에서 전환 후 보증금을 뺀 금액입니다. 보증금을 얼마나 내리고 월세로 돌리는지가 출발점입니다.</li>
+            <li><strong>법정 상한 월세를 계산합니다</strong>전환 대상 보증금 × 5.25% ÷ 12. 이 금액이 협상의 법적 천장입니다.</li>
+            <li><strong>제안받은 월세의 전환율을 역산합니다</strong>월세 × 12 ÷ 전환 대상 보증금 × 100. 5.25%를 넘으면 상한 초과이고, 4%대라면 법적으로는 문제가 없습니다.</li>
+            <li><strong>법이 아니라 시세로 비교합니다</strong>상한 이내라고 해서 무조건 적정한 것은 아닙니다. 같은 지역·같은 면적의 시장 전환율과 전세·월세 시세를 함께 보세요. 한국부동산원 R-ONE의 월세전환율 통계, 국토교통부 실거래가 공개시스템에서 확인할 수 있습니다.</li>
+          </ol>
+          <p>상한을 넘는 제안을 받았다면 협상 카드는 분명합니다. ① 법정 상한 금액과 근거 조문, ② 기준금리 공시일, ③ 초과분 반환청구권(제10조의2)의 존재, ④ 갱신이라면 5% 증액 상한까지. 감정적인 실랑이보다 숫자와 근거를 문서로 주고받는 편이 빠릅니다.</p>
+          <div class="callout">
+            <p><strong>합의할 때 문서에 남길 네 가지</strong> — ① 월세로 전환하는 보증금 액수, ② 적용한 전환율과 그 근거가 된 기준금리 공시일, ③ 월세 액수, ④ 이번 갱신이 계약갱신요구권 행사에 따른 것인지 여부. 마지막 항목이 나중에 5% 상한과 중도 해지권 적용을 가릅니다.</p>
+          </div>
+        </div>
+
+        <div class="card" id="mistakes">
+          <h2>6. 자주 하는 실수 6가지</h2>
+          <ul>
+            <li><strong>신규 계약에도 상한이 적용된다고 오해</strong> — 제7조의2는 이미 체결된 계약의 보증금을 월세로 전환하는 국면을 규제합니다. 처음 맺는 계약의 월세는 시장에서 정해집니다. 다만 전세를 월세로 감춰 바꾸는 재계약이라면, 그 전환 자체에는 여전히 상한이 걸립니다.</li>
+            <li><strong>옛 기준금리로 계산</strong> — 상한 4.5%(2.50%)나 5.0%(3.00%)로 계산한 블로그·계산기가 아직 검색됩니다. 2026년 12월 기준은 5.25%입니다.</li>
+            <li><strong>기존 보증금 전체에 요율 적용</strong> — 전환되는 금액에만 붙습니다. 2억원 전세에서 2,000만원만 남기고 1억 8,000만원을 전환한다면 기준은 2억원이 아니라 1억 8,000만원입니다.</li>
+            <li><strong>연 단위와 월 단위 혼동</strong> — 공식의 마지막 ÷12를 빼먹으면 상한이 12배로 계산됩니다.</li>
+            <li><strong>5% 증액 상한과 전환율 상한을 같은 것으로 착각</strong> — 두 상한은 근거 조문도, 계산 방식도 다르고 갱신 국면에서는 함께 걸립니다.</li>
+            <li><strong>보증금 증액 시 확정일자를 다시 받지 않음</strong> — 보증금이 올라가면 늘어난 금액에 대한 우선변제권을 확보하려고 확정일자를 다시 받아야 합니다. 전입신고만 되어 있다고 안심하면 안 됩니다.</li>
+          </ul>
+        </div>
+
+        <div class="card" id="reverse">
+          <h2>7. 월세를 전세로 돌릴 때 — 상한이 없으니 협상의 영역입니다</h2>
+          <p>법은 <strong>보증금 → 월세</strong> 방향만 규제합니다. 반대로 월세를 줄이고 보증금을 올리는 전환에는 법정 상한이 없고, 당사자가 합의로 정합니다. 그래서 임대인이 거절할 수도 있습니다. 특히 갱신 국면에서 조건을 바꾸는 것은 임차인의 동의가 필요한 일이라, “전세로 바꿔 달라”는 요청은 권리가 아니라 협상 제안입니다.</p>
+          <p>협상할 때 기준으로 삼을 숫자는 시장 전환율입니다. 시장 전환율이 5%대라면, 월세 50만원을 없애는 대신 보증금 1억 2,000만원을 더 내는 조건이 대략 균형점입니다(50만 × 12 ÷ 5% = 1억 2,000만원). 내가 가진 현금과 전세대출 금리를 함께 놓고 비교해야 실제로 유리한지 판단할 수 있습니다.</p>
+          <p><a href="index.html#calc" data-goto-tab="cmp">전세대출 이자 vs 월세 비교기로 월 주거비 계산하기 →</a></p>
+          <p class="small">전세로 옮기면 보증금이 커지는 만큼 반환 위험도 커집니다. 전입신고·확정일자, 근저당 채권최고액, 전세보증보험 가입 가능 여부를 계약 전에 확인하세요. 자세한 점검 항목은 <a href="guide-contract-checklist.html">계약 전후 안전 점검 체크리스트</a>에 정리했습니다.</p>
+        </div>
+
+        <div class="card" id="sources">
+          <h2>8. 근거 자료</h2>
+          <ul class="source-list">
+            <li><a href="https://www.law.go.kr/LSW/lsLinkProc.do?joLnkStr=%EC%A0%9C7%EC%A1%B0%EC%9D%982&amp;lsNm=%EC%A3%BC%ED%83%9D%EC%9E%84%EB%8C%80%EC%B0%A8%EB%B3%B4%ED%98%B8%EB%B2%95&amp;mode=11" target="_blank" rel="noopener noreferrer">주택임대차보호법 제7조의2(월차임 전환 시 산정률의 제한)</a> — 국가법령정보센터 (시행 2026. 1. 2.)</li>
+            <li><a href="https://www.law.go.kr/lsLinkProc.do?chrClsCd=010202&amp;joNo=000900000&amp;lsNm=%EC%A3%BC%ED%83%9D%EC%9E%84%EB%8C%80%EC%B0%A8%EB%B3%B4%ED%98%B8%EB%B2%95+%EC%8B%9C%ED%96%89%EB%A0%B9&amp;mode=10" target="_blank" rel="noopener noreferrer">주택임대차보호법 시행령 제9조(월차임 전환 시 산정률)</a> — 연 10%·연 2%p (시행 2026. 7. 1.)</li>
+            <li><a href="https://www.bok.or.kr/portal/singl/baseRate/list.do?menuNo=200676" target="_blank" rel="noopener noreferrer">한국은행 기준금리 추이</a> — 2026. 11. 26. 연 3.25%</li>
+            <li><a href="https://www.law.go.kr/LSW/lsLinkProc.do?joNo=000603000&amp;lsNm=%EC%A3%BC%ED%83%9D%EC%9E%84%EB%8C%80%EC%B0%A8%EB%B3%B4%ED%98%B8%EB%B2%95&amp;mode=10&amp;print=print" target="_blank" rel="noopener noreferrer">주택임대차보호법 제6조·제6조의3·제7조·제10조의2</a> — 계약 갱신, 증액 상한, 초과 차임 반환청구</li>
+            <li><a href="https://www.molit.go.kr/" target="_blank" rel="noopener noreferrer">국토교통부 주택임대차보호법 해설</a> — 갱신 시 전세→월세 전환은 임차인 동의 필요, 동의 시에도 제7조의2 적용</li>
+            <li><a href="https://www.reb.or.kr/r-one/" target="_blank" rel="noopener noreferrer">한국부동산원 R-ONE</a> — 지역별·주택유형별 시장 전환율 통계</li>
+            <li><a href="https://www.adrhome.reb.or.kr/adrhome/reb/transfer/transferCalculatorForm.do" target="_blank" rel="noopener noreferrer">주택 전월세 전환 계산기</a> — 한국부동산원·LH 임대차분쟁조정위원회</li>
+            <li><a href="https://renthome.go.kr/" target="_blank" rel="noopener noreferrer">렌트홈 임대료 계산</a> — 주택도시기금, 환산보증금 기준 증액률 확인</li>
+          </ul>
+        </div>
+
+        <div class="card faq" id="faq">
+          <h2>9. 자주 묻는 질문</h2>
+          <details open>
+            <summary>2026년 12월 전월세 전환율 법정 상한은 얼마인가요?</summary>
+            <p>연 5.25%입니다. 연 10%와 ‘기준금리 + 2%p’ 중 낮은 비율을 적용하는데, 2026년 11월 26일 기준금리가 연 3.25%로 인상되어 5.25%가 되었습니다. 기준금리가 바뀌면 상한도 바로 따라 바뀝니다.</p>
+          </details>
+          <details>
+            <summary>신규 계약의 월세도 법정 전환율을 넘으면 안 되나요?</summary>
+            <p>아닙니다. 제7조의2는 이미 체결된 계약의 보증금을 월 단위 차임으로 전환하는 경우를 규제합니다. 처음 맺는 계약의 월세 수준에는 직접 적용되지 않습니다. 다만 기존 계약을 갱신하며 전세를 월세로 바꾸는 경우라면, 그 전환에는 상한이 적용되고 임차인의 동의도 필요합니다.</p>
+          </details>
+          <details>
+            <summary>상한을 넘는 월세를 이미 냈다면 돌려받을 수 있나요?</summary>
+            <p>제10조의2에 따라 초과 지급한 차임 상당액의 반환을 청구할 수 있습니다. 제10조는 이 법에 위반된 약정 중 임차인에게 불리한 부분의 효력을 인정하지 않습니다. 실제 청구에는 계약서와 지급 내역이 근거가 되므로, 액수가 크거나 다툼이 예상되면 주택임대차분쟁조정위원회 조정이나 법률 상담을 함께 검토하세요.</p>
+          </details>
+          <details>
+            <summary>월세를 보증금으로 바꿀 때도 전환율 상한이 있나요?</summary>
+            <p>없습니다. 제7조의2는 보증금을 월차임으로 바꾸는 방향만 규제합니다. 반대 방향은 당사자 합의로 정하고, 시장 전환율 통계를 참고합니다. 갱신 과정에서 조건을 바꾸려면 임차인의 동의가 필요합니다.</p>
+          </details>
+          <details>
+            <summary>기준금리가 오르면 이미 정한 월세도 자동으로 오르나요?</summary>
+            <p>아닙니다. 전환율 상한은 전환을 합의하는 시점의 계산 기준입니다. 이미 계약서에 적은 월세를 올리려면 제7조의 증액청구 요건을 따라야 하고, 계약 또는 직전 증액 후 1년이 지나야 하며 20분의 1(5%)을 넘을 수 없습니다.</p>
+          </details>
+          <details>
+            <summary>전환율 상한과 지자체 조례는 어떤 관계인가요?</summary>
+            <p>전월세 전환율 상한은 국가 법률(주택임대차보호법)이 정하는 전국 공통 기준입니다. 반면 중개보수 요율은 시·도 조례로 달라질 수 있습니다. 두 제도는 근거 법률이 다르니 함께 섞어 생각하지 마세요. 중개보수는 <a href="guide-brokerage-fee.html">중개보수 상한요율 가이드</a>에서 따로 정리했습니다.</p>
+          </details>
+        </div>
+
+        <div class="card">
+          <h2>함께 읽으면 좋은 가이드</h2>
+          <ul class="related">
+            <li><a href="guide-brokerage-fee.html">2026년 임대차 중개보수(복비) 상한요율표와 부가세·영수증 체크<small>거래금액 계산 공식, 한도액 구간, 현금영수증까지</small></a></li>
+            <li><a href="guide-contract-checklist.html">자취·전월세 계약 전후 1분 안전 점검 체크리스트<small>등기부등본·신탁·전입신고·확정일자·보증보험</small></a></li>
+          </ul>
+          <div class="cta-row" style="margin-top:18px">
+            <a class="btn btn-primary" href="index.html#calc" data-goto-tab="conv">내 조건으로 상한 월세 계산하기</a>
+            <a class="btn btn-ghost" href="index.html#guide">계산 원리 보기</a>
+          </div>
+        </div>
+
+        <p class="small">이 글은 2026년 12월 18일 기준 법령과 공식 자료를 확인해 작성한 일반 정보입니다. 법률·세무 자문이 아니며, 개별 계약의 최종 판단은 계약 내용과 사실관계에 따라 달라집니다. 분쟁이 있으면 주택임대차분쟁조정위원회, 대한법률구조공단 등 공식 창구에 문의하세요. 문의: <a href="mailto:sh3-lee@naver.com">sh3-lee@naver.com</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand-col">
+        <a class="brand" href="index.html" aria-label="집점검 홈">
+          <span class="brand-name">집점검</span>
+        </a>
+        <p class="footer-desc">부동산·자취 계약 1분 점검 계산기.<br>입력한 정보는 서버에 전송되지 않습니다.</p>
+      </div>
+      <nav class="footer-links" aria-label="약관 및 안내">
+        <a href="index.html#calc">계산기</a>
+        <a href="guide-conversion-rate.html">전월세 전환율</a>
+        <a href="guide-brokerage-fee.html">중개보수</a>
+        <a href="guide-contract-checklist.html">계약 체크리스트</a>
+        <a href="about.html">서비스 소개</a>
+        <a href="privacy.html">개인정보처리방침</a>
+        <a href="terms.html">이용약관</a>
+      </nav>
+      <p class="footer-note">기준일 2026년 12월 18일 · 이 사이트의 계산 결과는 참고용 정보이며 법률·세무 자문이 아닙니다.<br>© 2026 집점검</p>
+    </div>
+  </footer>
+</body>
+</html>
