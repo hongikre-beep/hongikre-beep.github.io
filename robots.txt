@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://hongikre-beep.github.io/-/sitemap.xml
+Sitemap: https://hongikre-beep.github.io/sitemap.xml
