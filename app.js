@@ -411,7 +411,7 @@
       capMeter = '<div class="meter-box" aria-hidden="true">' +
         '<div class="meter-top"><span>요율 계산액 <strong>' + fmtWon(rateFee) + '</strong></span><span>한도액 <strong>' + fmtWon(br.cap) + '</strong></span></div>' +
         '<div class="meter-track"><div class="meter-fill' + (capped ? ' is-bad' : '') + '" style="width:' + rPct.toFixed(2) + '%"></div>' +
-        '<span class="meter-cap" style="left:' + cPct.toFixed(2) + '%" data-label="한도 " + fmtWon(br.cap) + '"></span></div>' +
+        '<span class="meter-cap" style="left:' + cPct.toFixed(2) + '%" data-label="한도 ' + fmtWon(br.cap) + '"></span></div>' +
         '<div class="meter-legend"><span>0원</span><span>' + (capped ? '한도액 초과 → 한도액 적용' : '한도액 이내') + '</span><span>' + fmtWon(maxScale) + '</span></div>' +
         '</div>';
     }
