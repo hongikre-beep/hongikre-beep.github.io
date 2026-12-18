@@ -73,6 +73,8 @@
     return parts.join(' ') + ' 원';
   }
 
+  function koreanAmountShort(man) { return koreanAmount(man).replace(/ 원$/, ''); }
+
   function errorBox(msg) {
     return '<div class="error-box" role="alert">' + msg + '</div>';
   }
@@ -618,10 +620,10 @@
       '<div class="mini-grid">' +
         '<div class="' + jeonseCardClass + '"><p class="mini-label">전세 (대출 이자)</p><p class="mini-value">' +
           fmtWon(interestW) + '<small> /월</small></p><p class="mini-sub">대출 ' +
-          koreanAmount(loanW / MAN) + ' · 자기자금 ' + koreanAmount(ownW / MAN) + '</p></div>' +
+          koreanAmountShort(loanW / MAN) + ' · 자기자금 ' + koreanAmountShort(ownW / MAN) + '</p></div>' +
         '<div class="' + wolseCardClass + '"><p class="mini-label">월세</p><p class="mini-value">' +
           fmtWon(wRentW) + '<small> /월</small></p><p class="mini-sub">보증금 ' +
-          koreanAmount(wDepM) + '</p></div>' +
+          koreanAmountShort(wDepM) + '</p></div>' +
       '</div>' +
       '<div class="verdict ' + verdictClass + '">' + verdictText + '</div>' +
       bars +
