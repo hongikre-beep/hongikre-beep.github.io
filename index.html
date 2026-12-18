@@ -8,7 +8,7 @@
   <meta name="description" content="전월세 전환율, 임대차 중개보수(복비) 상한, 전세대출 이자와 월세 비교를 1분 만에 계산하는 무료 계산기. 2026년 최신 법정 요율과 한국은행 기준금리를 반영했고, 회원가입 없이 브라우저에서 바로 계산합니다.">
   <meta name="keywords" content="전월세 전환율 계산기, 전월세 전환율, 월세 전환 계산, 법정 전환율 상한, 중개보수 계산기, 복비 계산기, 부동산 복비 상한, 월세 중개수수료, 전세대출 이자 계산, 전세 vs 월세, 자취 계산기">
   <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#0f766e">
+  <meta name="theme-color" content="#06151d">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="집점검">
   <meta property="og:locale" content="ko_KR">
@@ -17,6 +17,8 @@
   <link rel="canonical" href="https://hongikre-beep.github.io/">
   <meta property="og:url" content="https://hongikre-beep.github.io/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
   {
@@ -101,9 +103,15 @@
     <div class="container header-inner">
       <a class="brand" href="index.html" aria-label="집점검 홈">
         <svg class="brand-mark" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true">
-          <rect width="32" height="32" rx="9" fill="#0f766e"/>
+          <defs>
+            <linearGradient id="brandGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#13b5a0"/>
+              <stop offset="1" stop-color="#075e51"/>
+            </linearGradient>
+          </defs>
+          <rect width="32" height="32" rx="9" fill="url(#brandGrad)"/>
           <path d="M8 16.2 16 9l8 7.2v7.3a1 1 0 0 1-1 1h-4.4v-5.2h-5.2v5.2H9a1 1 0 0 1-1-1v-7.3Z" fill="#fff"/>
-          <path d="m19.4 13.3 1.5 1.5 2.6-2.8" fill="none" stroke="#0f766e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="m19.4 13.3 1.5 1.5 2.6-2.8" fill="none" stroke="#075e51" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
         <span class="brand-name">집점검</span>
       </a>
@@ -113,22 +121,38 @@
         <a href="#guides">계약 가이드</a>
         <a href="#faq">FAQ</a>
         <a href="about.html">소개</a>
+        <a class="nav-cta" href="#calc">1분 점검 시작</a>
       </nav>
     </div>
   </header>
 
   <main id="main">
     <section class="hero">
-      <div class="container hero-inner">
-        <p class="eyebrow">2026년 최신 법정 기준 반영 · 로그인 없이 무료</p>
-        <h1>부동산·자취 계약<br><span class="accent">1분 점검</span> 계산기</h1>
-        <p class="hero-lead">“이 월세, 법정 상한을 넘는 걸까?”<br>전월세 전환율부터 복비 상한, 전세대출 vs 월세까지 — 계약 전에 꼭 확인해야 할 숫자를 1분 만에 계산하세요.</p>
-        <div class="hero-chips">
-          <a class="chip" href="#calc" data-goto-tab="conv">① 전월세 전환율</a>
-          <a class="chip" href="#calc" data-goto-tab="fee">② 복비 상한</a>
-          <a class="chip" href="#calc" data-goto-tab="cmp">③ 전세대출 vs 월세</a>
+      <div class="container hero-grid">
+        <div class="hero-inner">
+          <p class="eyebrow">2026년 최신 법정 기준 반영 · 로그인 없이 무료</p>
+          <h1>부동산·자취 계약<br><span class="accent">1분 점검</span> 계산기</h1>
+          <p class="hero-lead">“이 월세, 법정 상한을 넘는 걸까?”<br>전월세 전환율부터 복비 상한, 전세대출 vs 월세까지 — 계약 전에 꼭 확인해야 할 숫자를 1분 만에 계산하세요.</p>
+          <div class="hero-chips">
+            <a class="chip" href="#calc" data-goto-tab="conv"><span class="chip-dot" aria-hidden="true">1</span>전월세 전환율</a>
+            <a class="chip" href="#calc" data-goto-tab="fee"><span class="chip-dot" aria-hidden="true">2</span>복비 상한</a>
+            <a class="chip" href="#calc" data-goto-tab="cmp"><span class="chip-dot" aria-hidden="true">3</span>전세대출 vs 월세</a>
+          </div>
+          <p class="hero-meta">한국은행 기준금리 <strong>3.25%</strong> (2026.11.26~) · 법정 전환율 상한 <strong>연 5.25%</strong></p>
         </div>
-        <p class="hero-meta">한국은행 기준금리 <strong>3.25%</strong> (2026.11.26~) · 법정 전환율 상한 <strong>연 5.25%</strong></p>
+        <aside class="hero-board" aria-label="2026년 12월 기준 법정 수치 요약">
+          <div class="hero-board-head">
+            <span class="hero-board-title">2026년 12월 기준 숫자</span>
+            <span class="hero-board-live">최신 반영</span>
+          </div>
+          <ul class="stat-list">
+            <li><span class="stat-label">한국은행 기준금리</span><span class="stat-value">연 3.25%</span></li>
+            <li><span class="stat-label">전월세 전환율 법정 상한</span><span class="stat-value hl">연 5.25%</span></li>
+            <li><span class="stat-label">임대차 중개보수 상한요율</span><span class="stat-value">0.3 ~ 0.6%</span></li>
+            <li><span class="stat-label">전세대출 기본 금리 (예시)</span><span class="stat-value">연 4.9%</span></li>
+          </ul>
+          <p class="hero-board-foot">2026.11.26 기준금리 인상(3.00% → 3.25%)을 반영했습니다. 모든 계산은 내 브라우저에서만 실행되고, 입력한 금액은 어디에도 전송되지 않습니다.</p>
+        </aside>
       </div>
     </section>
 
@@ -164,12 +188,26 @@
             <div class="card form-card">
               <h3 class="card-title">전월세 전환율 &amp; 적정 월세 계산기</h3>
               <p class="card-desc">전세(또는 반전세) 보증금 일부를 월세로 바꿀 때, 제안받은 월세가 법정 상한을 넘는지 확인하세요.</p>
+              <div class="preset-row" aria-label="예시 조건 불러오기">
+                <span class="preset-label">예시</span>
+                <button type="button" class="preset" data-preset="conv" data-preset-idx="0">2억 → 보증금 2천·월 60</button>
+                <button type="button" class="preset" data-preset="conv" data-preset-idx="1">3억 → 보증금 3천·월 130</button>
+                <button type="button" class="preset" data-preset="conv" data-preset-idx="2">1.5억 → 보증금 5천·월 50</button>
+              </div>
               <form id="conv-form" novalidate autocomplete="off">
                 <div class="field">
                   <label for="conv-before">기존 보증금 (전세금)</label>
                   <div class="input-wrap">
                     <input id="conv-before" name="conv-before" type="number" inputmode="decimal" min="0" step="10" value="20000" aria-describedby="conv-before-hint">
                     <span class="unit" aria-hidden="true">만원</span>
+                  </div>
+                  <p class="amount-ko" data-amount-for="conv-before" aria-live="polite">2억 원</p>
+                  <div class="quick-btns" aria-label="기존 보증금 빠른 조정">
+                    <button type="button" class="qbtn is-plus" data-for="conv-before" data-add="1000">+1,000만</button>
+                    <button type="button" class="qbtn is-plus" data-for="conv-before" data-add="5000">+5,000만</button>
+                    <button type="button" class="qbtn is-plus" data-for="conv-before" data-add="10000">+1억</button>
+                    <button type="button" class="qbtn is-minus" data-for="conv-before" data-add="-1000">−1,000만</button>
+                    <button type="button" class="qbtn is-reset" data-for="conv-before" data-set="20000">초기화</button>
                   </div>
                   <p class="hint" id="conv-before-hint">현재 계약의 전세금 또는 반전세 보증금</p>
                 </div>
@@ -179,7 +217,19 @@
                     <input id="conv-after" name="conv-after" type="number" inputmode="decimal" min="0" step="10" value="2000" aria-describedby="conv-after-hint">
                     <span class="unit" aria-hidden="true">만원</span>
                   </div>
-                  <p class="hint" id="conv-after-hint">보증금 중 일부를 월세로 돌리고 남는 보증금</p>
+                  <p class="amount-ko" data-amount-for="conv-after" aria-live="polite">2,000만 원</p>
+                  <div class="quick-btns" aria-label="전환 후 보증금 빠른 조정">
+                    <button type="button" class="qbtn is-plus" data-for="conv-after" data-add="500" data-max-from="conv-before">+500만</button>
+                    <button type="button" class="qbtn is-plus" data-for="conv-after" data-add="1000" data-max-from="conv-before">+1,000만</button>
+                    <button type="button" class="qbtn is-minus" data-for="conv-after" data-add="-500">−500만</button>
+                    <button type="button" class="qbtn is-reset" data-for="conv-after" data-set="2000">초기화</button>
+                  </div>
+                  <div class="range-row">
+                    <span class="range-bound" aria-hidden="true">0</span>
+                    <input type="range" class="range" data-range-for="conv-after" min="0" max="20000" step="10" value="2000" aria-label="월세 전환 후 보증금 슬라이더">
+                    <span class="range-bound" aria-hidden="true">기존 보증금</span>
+                  </div>
+                  <p class="hint" id="conv-after-hint">보증금 중 일부를 월세로 돌리고 남는 보증금 (기존 보증금보다 작아야 합니다)</p>
                 </div>
                 <div class="field">
                   <label for="conv-rent">제안받은 월세</label>
@@ -187,12 +237,30 @@
                     <input id="conv-rent" name="conv-rent" type="number" inputmode="decimal" min="0" step="1" value="60">
                     <span class="unit" aria-hidden="true">만원</span>
                   </div>
+                  <p class="amount-ko" data-amount-for="conv-rent" aria-live="polite">60만 원</p>
+                  <div class="quick-btns" aria-label="제안받은 월세 빠른 조정">
+                    <button type="button" class="qbtn is-plus" data-for="conv-rent" data-add="10">+10만</button>
+                    <button type="button" class="qbtn is-plus" data-for="conv-rent" data-add="50">+50만</button>
+                    <button type="button" class="qbtn is-minus" data-for="conv-rent" data-add="-10">−10만</button>
+                    <button type="button" class="qbtn is-reset" data-for="conv-rent" data-set="60">초기화</button>
+                  </div>
+                  <div class="range-row">
+                    <span class="range-bound" aria-hidden="true">0</span>
+                    <input type="range" class="range" data-range-for="conv-rent" min="0" max="300" step="1" value="60" aria-label="제안받은 월세 슬라이더">
+                    <span class="range-bound" aria-hidden="true">300만</span>
+                  </div>
                   <p class="hint">보증금을 줄이는 대신 새로 내게 되는 월세</p>
                 </div>
                 <p class="form-note">법정 상한 = 연 10%와 (한국은행 기준금리 + 2%p) 중 낮은 비율 → <strong>2026.11.26 기준 연 5.25%</strong></p>
               </form>
             </div>
             <div class="card result-card">
+              <div class="result-tools" style="justify-content:flex-end;margin-bottom:8px">
+                <button type="button" class="copy-btn" data-copy="conv" aria-label="전월세 전환율 계산 결과 복사">
+                  <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2.5" width="8" height="11" rx="2"/><path d="M6.2 2.5V2a1 1 0 0 1 1-1h1.6a1 1 0 0 1 1 1v.5"/></svg>
+                  <span class="copy-label">결과 복사</span>
+                </button>
+              </div>
               <div id="conv-result" class="result" aria-live="polite" aria-atomic="true"></div>
               <p class="result-foot">기준일 2026-12-16 · 주택임대차보호법 제7조의2, 시행령 제9조</p>
             </div>
@@ -206,6 +274,12 @@
             <div class="card form-card">
               <h3 class="card-title">임대차 중개보수(복비) 상한 계산기</h3>
               <p class="card-desc">전세·월세 계약 전에 한쪽 당사자가 부담할 수 있는 중개보수의 최대 금액을 확인하세요. 상한은 협의의 출발점이며, 부가세는 별도입니다.</p>
+              <div class="preset-row" aria-label="예시 조건 불러오기">
+                <span class="preset-label">예시</span>
+                <button type="button" class="preset" data-preset="fee" data-preset-idx="0">전세 3억</button>
+                <button type="button" class="preset" data-preset="fee" data-preset-idx="1">월세 보증금 1,000·월 50</button>
+                <button type="button" class="preset" data-preset="fee" data-preset-idx="2">전세 8,000만</button>
+              </div>
               <form id="fee-form" novalidate autocomplete="off">
                 <fieldset class="field fieldset-plain">
                   <legend>거래 유형</legend>
@@ -220,12 +294,27 @@
                     <input id="fee-deposit" name="fee-deposit" type="number" inputmode="decimal" min="0" step="10" value="30000">
                     <span class="unit" aria-hidden="true">만원</span>
                   </div>
+                  <p class="amount-ko" data-amount-for="fee-deposit" aria-live="polite">3억 원</p>
+                  <div class="quick-btns" aria-label="전세금·보증금 빠른 조정">
+                    <button type="button" class="qbtn is-plus" data-for="fee-deposit" data-add="1000">+1,000만</button>
+                    <button type="button" class="qbtn is-plus" data-for="fee-deposit" data-add="5000">+5,000만</button>
+                    <button type="button" class="qbtn is-plus" data-for="fee-deposit" data-add="10000">+1억</button>
+                    <button type="button" class="qbtn is-minus" data-for="fee-deposit" data-add="-1000">−1,000만</button>
+                    <button type="button" class="qbtn is-reset" data-for="fee-deposit" data-set="30000">초기화</button>
+                  </div>
                 </div>
                 <div class="field" id="fee-rent-field" hidden>
                   <label for="fee-rent">월세</label>
                   <div class="input-wrap">
                     <input id="fee-rent" name="fee-rent" type="number" inputmode="decimal" min="0" step="1" value="50">
                     <span class="unit" aria-hidden="true">만원</span>
+                  </div>
+                  <p class="amount-ko" data-amount-for="fee-rent" aria-live="polite">50만 원</p>
+                  <div class="quick-btns" aria-label="월세 빠른 조정">
+                    <button type="button" class="qbtn is-plus" data-for="fee-rent" data-add="10">+10만</button>
+                    <button type="button" class="qbtn is-plus" data-for="fee-rent" data-add="50">+50만</button>
+                    <button type="button" class="qbtn is-minus" data-for="fee-rent" data-add="-10">−10만</button>
+                    <button type="button" class="qbtn is-reset" data-for="fee-rent" data-set="50">초기화</button>
                   </div>
                   <p class="hint">거래금액 = 보증금 + (월세 × 100). 이 합계가 5천만원 미만이면 보증금 + (월세 × 70)으로 다시 계산합니다.</p>
                 </div>
@@ -240,6 +329,12 @@
               </form>
             </div>
             <div class="card result-card">
+              <div class="result-tools" style="justify-content:flex-end;margin-bottom:8px">
+                <button type="button" class="copy-btn" data-copy="fee" aria-label="중개보수 계산 결과 복사">
+                  <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2.5" width="8" height="11" rx="2"/><path d="M6.2 2.5V2a1 1 0 0 1 1-1h1.6a1 1 0 0 1 1 1v.5"/></svg>
+                  <span class="copy-label">결과 복사</span>
+                </button>
+              </div>
               <div id="fee-result" class="result" aria-live="polite" aria-atomic="true"></div>
               <p class="result-foot">기준일 2026-12-16 · 공인중개사법 시행규칙 제20조·별표 1(주택 임대차 상한요율)</p>
             </div>
@@ -253,6 +348,11 @@
             <div class="card form-card">
               <h3 class="card-title">전세대출 이자 vs 월세 비교기</h3>
               <p class="card-desc">같은 돈으로 전세를 갈 때 드는 대출 이자와 월세를 비교하고, 손익분기 조건을 찾아보세요.</p>
+              <div class="preset-row" aria-label="예시 조건 불러오기">
+                <span class="preset-label">예시</span>
+                <button type="button" class="preset" data-preset="cmp" data-preset-idx="0">전세 3억 vs 월세 5천·90</button>
+                <button type="button" class="preset" data-preset="cmp" data-preset-idx="1">전세 2억 vs 월세 1천·60</button>
+              </div>
               <form id="cmp-form" novalidate autocomplete="off">
                 <fieldset class="fieldset-plain">
                   <legend class="group-title">전세 조건</legend>
@@ -262,6 +362,14 @@
                       <input id="cmp-jeonse" name="cmp-jeonse" type="number" inputmode="decimal" min="0" step="10" value="30000">
                       <span class="unit" aria-hidden="true">만원</span>
                     </div>
+                    <p class="amount-ko" data-amount-for="cmp-jeonse" aria-live="polite">3억 원</p>
+                    <div class="quick-btns" aria-label="전세보증금 빠른 조정">
+                      <button type="button" class="qbtn is-plus" data-for="cmp-jeonse" data-add="1000">+1,000만</button>
+                      <button type="button" class="qbtn is-plus" data-for="cmp-jeonse" data-add="5000">+5,000만</button>
+                      <button type="button" class="qbtn is-plus" data-for="cmp-jeonse" data-add="10000">+1억</button>
+                      <button type="button" class="qbtn is-minus" data-for="cmp-jeonse" data-add="-1000">−1,000만</button>
+                      <button type="button" class="qbtn is-reset" data-for="cmp-jeonse" data-set="30000">초기화</button>
+                    </div>
                   </div>
                   <div class="field-row">
                     <div class="field">
@@ -270,6 +378,10 @@
                         <input id="cmp-ratio" name="cmp-ratio" type="number" inputmode="decimal" min="0" max="100" step="1" value="80">
                         <span class="unit" aria-hidden="true">%</span>
                       </div>
+                      <div class="quick-btns" aria-label="대출 비율 빠른 조정">
+                        <button type="button" class="qbtn is-plus" data-for="cmp-ratio" data-add="10">+10%</button>
+                        <button type="button" class="qbtn is-minus" data-for="cmp-ratio" data-add="-10">−10%</button>
+                      </div>
                     </div>
                     <div class="field">
                       <label for="cmp-loanrate">대출금리 (연)</label>
@@ -277,26 +389,52 @@
                         <input id="cmp-loanrate" name="cmp-loanrate" type="number" inputmode="decimal" min="0" max="100" step="0.01" value="4.9">
                         <span class="unit" aria-hidden="true">%</span>
                       </div>
+                      <div class="quick-btns" aria-label="대출금리 빠른 조정">
+                        <button type="button" class="qbtn is-plus" data-for="cmp-loanrate" data-add="0.5">+0.5%p</button>
+                        <button type="button" class="qbtn is-minus" data-for="cmp-loanrate" data-add="-0.5">−0.5%p</button>
+                      </div>
                     </div>
+                  </div>
+                  <div class="range-row">
+                    <span class="range-bound" aria-hidden="true">0%</span>
+                    <input type="range" class="range" data-range-for="cmp-ratio" min="0" max="100" step="1" value="80" aria-label="대출 비율 슬라이더">
+                    <span class="range-bound" aria-hidden="true">100%</span>
+                  </div>
+                  <div class="range-row">
+                    <span class="range-bound" aria-hidden="true">0%</span>
+                    <input type="range" class="range" data-range-for="cmp-loanrate" min="0" max="10" step="0.05" value="4.9" aria-label="대출금리 슬라이더">
+                    <span class="range-bound" aria-hidden="true">10%</span>
                   </div>
                   <p class="hint">전세보증금 × 대출 비율 = 대출금액. 대출금리 기본값은 2026년 12월 은행권 전세대출 평균 수준(연 4%대 후반)을 참고한 예시입니다.</p>
                 </fieldset>
                 <fieldset class="fieldset-plain">
                   <legend class="group-title">월세 조건</legend>
-                  <div class="field-row">
-                    <div class="field">
-                      <label for="cmp-wolse-deposit">월세 보증금</label>
-                      <div class="input-wrap">
-                        <input id="cmp-wolse-deposit" name="cmp-wolse-deposit" type="number" inputmode="decimal" min="0" step="10" value="5000">
-                        <span class="unit" aria-hidden="true">만원</span>
-                      </div>
+                  <div class="field">
+                    <label for="cmp-wolse-deposit">월세 보증금</label>
+                    <div class="input-wrap">
+                      <input id="cmp-wolse-deposit" name="cmp-wolse-deposit" type="number" inputmode="decimal" min="0" step="10" value="5000">
+                      <span class="unit" aria-hidden="true">만원</span>
                     </div>
-                    <div class="field">
-                      <label for="cmp-wolse-rent">월세</label>
-                      <div class="input-wrap">
-                        <input id="cmp-wolse-rent" name="cmp-wolse-rent" type="number" inputmode="decimal" min="0" step="1" value="90">
-                        <span class="unit" aria-hidden="true">만원</span>
-                      </div>
+                    <p class="amount-ko" data-amount-for="cmp-wolse-deposit" aria-live="polite">5,000만 원</p>
+                    <div class="quick-btns" aria-label="월세 보증금 빠른 조정">
+                      <button type="button" class="qbtn is-plus" data-for="cmp-wolse-deposit" data-add="500">+500만</button>
+                      <button type="button" class="qbtn is-plus" data-for="cmp-wolse-deposit" data-add="1000">+1,000만</button>
+                      <button type="button" class="qbtn is-minus" data-for="cmp-wolse-deposit" data-add="-500">−500만</button>
+                      <button type="button" class="qbtn is-reset" data-for="cmp-wolse-deposit" data-set="5000">초기화</button>
+                    </div>
+                  </div>
+                  <div class="field">
+                    <label for="cmp-wolse-rent">월세</label>
+                    <div class="input-wrap">
+                      <input id="cmp-wolse-rent" name="cmp-wolse-rent" type="number" inputmode="decimal" min="0" step="1" value="90">
+                      <span class="unit" aria-hidden="true">만원</span>
+                    </div>
+                    <p class="amount-ko" data-amount-for="cmp-wolse-rent" aria-live="polite">90만 원</p>
+                    <div class="quick-btns" aria-label="월세 빠른 조정">
+                      <button type="button" class="qbtn is-plus" data-for="cmp-wolse-rent" data-add="10">+10만</button>
+                      <button type="button" class="qbtn is-plus" data-for="cmp-wolse-rent" data-add="50">+50만</button>
+                      <button type="button" class="qbtn is-minus" data-for="cmp-wolse-rent" data-add="-10">−10만</button>
+                      <button type="button" class="qbtn is-reset" data-for="cmp-wolse-rent" data-set="90">초기화</button>
                     </div>
                   </div>
                 </fieldset>
@@ -304,6 +442,12 @@
               </form>
             </div>
             <div class="card result-card">
+              <div class="result-tools" style="justify-content:flex-end;margin-bottom:8px">
+                <button type="button" class="copy-btn" data-copy="cmp" aria-label="전세대출 월세 비교 결과 복사">
+                  <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2.5" width="8" height="11" rx="2"/><path d="M6.2 2.5V2a1 1 0 0 1 1-1h1.6a1 1 0 0 1 1 1v.5"/></svg>
+                  <span class="copy-label">결과 복사</span>
+                </button>
+              </div>
               <div id="cmp-result" class="result" aria-live="polite" aria-atomic="true"></div>
               <p class="result-foot">기준일 2026-12-16 · 단순 월 주거비 비교(보증금·관리비 제외)</p>
             </div>
@@ -590,7 +734,7 @@
         <a href="#sources">출처</a>
         <a href="#faq">자주 묻는 질문</a>
       </nav>
-      <p class="footer-note">기준일 2026년 12월 16일 · 이 사이트의 계산 결과는 참고용 정보이며 법률·세무 자문이 아닙니다.<br>© 2026 집점검</p>
+      <p class="footer-note">기준일 2026년 12월 16일 · 이 사이트의 계산 결과는 참고용 정보이며 법률·세무 자문이 아닙니다.<br>문의: <a href="mailto:sh3-lee@naver.com" style="color:#b9c8d2;">sh3-lee@naver.com</a> · © 2026 집점검</p>
     </div>
   </footer>
 
