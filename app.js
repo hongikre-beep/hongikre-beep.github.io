@@ -246,8 +246,8 @@
     out.innerHTML =
       '<div class="result-head"><span class="result-label">계산된 전월세 전환율</span>' + badge + '</div>' +
       '<p class="result-hero ' + (over ? 'is-bad' : 'is-ok') + '">' + rate.toFixed(2) + '<small>%</small></p>' +
-      '<p class="result-sub">전세 ' + fmtMan(manToWon(beforeM)) + ' → 보증금 ' + fmtMan(manToWon(afterM)) + ' · 월세 ' +
-        fmtMan(rentWon) + '</p>' +
+      '<p class="result-sub">전세 ' + koreanAmount(beforeM) + ' → 보증금 ' + koreanAmount(afterM) + ' · 월세 ' +
+        koreanAmount(rentM) + '</p>' +
       verdict +
       meter +
       '<dl class="result-list">' + rows + '</dl>' +
@@ -618,10 +618,10 @@
       '<div class="mini-grid">' +
         '<div class="' + jeonseCardClass + '"><p class="mini-label">전세 (대출 이자)</p><p class="mini-value">' +
           fmtWon(interestW) + '<small> /월</small></p><p class="mini-sub">대출 ' +
-          fmtMan(loanW) + ' · 자기자금 ' + fmtMan(ownW) + '</p></div>' +
+          koreanAmount(loanW / MAN) + ' · 자기자금 ' + koreanAmount(ownW / MAN) + '</p></div>' +
         '<div class="' + wolseCardClass + '"><p class="mini-label">월세</p><p class="mini-value">' +
           fmtWon(wRentW) + '<small> /월</small></p><p class="mini-sub">보증금 ' +
-          fmtMan(wDepW) + '</p></div>' +
+          koreanAmount(wDepM) + '</p></div>' +
       '</div>' +
       '<div class="verdict ' + verdictClass + '">' + verdictText + '</div>' +
       bars +
