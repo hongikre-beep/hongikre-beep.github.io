@@ -1403,6 +1403,8 @@ ul.checklist li.check-item::before { content: none; }
 
 @media (max-width: 560px) {
   .container { padding: 0 16px; }
+  .main-nav a[href="#guide"],
+  .main-nav a[href="index.html#guide"] { display: none; }
   .hero { padding: 40px 0 42px; }
   .hero-board { padding: 18px; }
   .section { padding: 42px 0; }
